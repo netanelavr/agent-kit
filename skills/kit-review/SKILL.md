@@ -69,6 +69,8 @@ If this change belongs to a feature that has a `decisions.md` (`docs/features/<f
 - Missing tests (critical paths)
 - Boy Scout (optional)
 
+Every P0/P1 finding is verified by a separate agent against the code itself (real or noise) before entering a fix loop. A false finding costs a full fix round.
+
 ### 5. Could this be done better?
 - Alternative + why + trade-offs — only if meaningful
 

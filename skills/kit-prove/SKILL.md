@@ -42,6 +42,7 @@ Same endpoint / query / UI flow / log line for both captures.
 - Mockups, HTML→PNG “screenshots”, reconstructed diagrams sold as authentic
 - “I ran it” with no artifact
 - Summaries without the underlying command + output
+- A gate that was skipped, errored, or timed out is unproven, not passed, including after a re-run.
 
 ## Flow
 
