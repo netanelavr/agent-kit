@@ -71,6 +71,18 @@ If this change belongs to a feature that has a `decisions.md` (`docs/features/<f
 
 Every P0/P1 finding is verified by a separate agent against the code itself (real or noise) before entering a fix loop. A false finding costs a full fix round.
 
+**P0 check status.** For each P0 check in `references/review-checklist.md` ("P0 — Critical"), report exactly one status: **Checked and clean**, **Finding**, or **Not checked**. A "Not checked" line adds a one-line reason. A review with no findings still lists every P0 check with its status, so it shows which critical checks actually ran. This applies only to P0 checks.
+
+When dismissing or downgrading a finding, cite the exact file and line in the code under review that justify it. If you can't verify it in the code, leave the finding open and say what's missing.
+
+Example:
+
+```
+P0 checks:
+- Security: Checked and clean
+- Error handling gaps on critical paths: Not checked — CI logs were unavailable, so crash behavior on the changed path could not be confirmed
+```
+
 ### 5. Could this be done better?
 - Alternative + why + trade-offs — only if meaningful
 
