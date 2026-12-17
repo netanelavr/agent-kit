@@ -41,6 +41,7 @@ Always-on rules are **not** installed by `npx skills add`. Copy `rules/*.mdc` if
 | `kit-audit-skills` | After adding/renaming skills: overlaps, contradictions, stale names, catalog drift |
 | `kit-capture-lesson` | Turn a steering/repeated miss into a short written rule; wait for approval |
 | `kit-evolve` | Evolve and prune skills/rules from repeated corrections; keep or delete only after a measured with/without replay |
+| `kit-goal-craft` | Write a paste-ready `/goal` prompt: measurable target, quality floor, benchmark, boundaries, loop, stop condition |
 
 ## Rules Catalog
 
