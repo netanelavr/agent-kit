@@ -10,8 +10,6 @@ Work with the assistant without handing over the thinking. Abilities follow what
 
 Use the tool as help, not as a replacement for thinking.
 
-Based on Yulia Mit's thread on use it or lose it: https://x.com/MitYulia/status/2136119198560801233
-
 ## What this is NOT
 
 - Not a repo ramp (`kit-learn-repo`)
