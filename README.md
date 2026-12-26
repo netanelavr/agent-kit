@@ -36,6 +36,7 @@ Always-on rules are **not** installed by `npx skills add`. Copy `rules/*.mdc` if
 | `kit-prove` | Live proof for “it works” claims — smoke or runtime path; probes stay temporary |
 | `kit-explain` | Problem / Solution / How + one compact mermaid |
 | `kit-learn-repo` | Ramp on a repo: layout, run/test, safe change points |
+| `kit-use-it-or-lose-it` | Keep retrieval and reasoning with the person while using the assistant |
 | `kit-check-blast` | What else could this change break — prove the safety fact |
 | `kit-audit-metrics` | Honest aggregate analytics — define, query, provenance, no invented numbers |
 | `kit-audit-skills` | After adding/renaming skills: overlaps, contradictions, stale names, catalog drift |
